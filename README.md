@@ -10,7 +10,7 @@
 
 **BigRatOS** is a conceptual, non-systemd, privacy-centric Linux distribution project. Classified strictly as **pure vaporware and a complete internet hoax**, BigRatOS is discussed in internet Linux iceberg videos, but exists without verifiable source code, public repos, or bootable ISO images.
 
-Much like the **Xia Dynasty** in history—known almost entirely through secondary references rather than direct physical evidence—BigRatOS exists purely in online discussions through viral videos and staged photos. 
+Much like the **Xia Dynasty** in history known almost entirely through secondary references rather than direct physical evidence BigRatOS exists purely in online discussions through viral videos and staged photos. 
 
 It was meant to be a "tinfoil hat" distribution: a theoretical OS envisioned for paranoid-level system isolation and privacy.
 
